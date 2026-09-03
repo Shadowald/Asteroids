@@ -9,6 +9,7 @@ PLAYER_TURN_SPEED = 300  # degrees per second
 PLAYER_SPEED = 200  # pixels per second
 SHOT_RADIUS = 5
 PLAYER_SHOT_SPEED = 500  # pixels per second
+PLAYER_SHOT_COOLDOWN_SECONDS = 0.3
 
 #Asteroid constants
 ASTEROID_MIN_RADIUS = 20
